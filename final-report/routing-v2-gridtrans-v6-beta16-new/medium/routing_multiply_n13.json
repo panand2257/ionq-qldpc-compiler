@@ -1,0 +1,126 @@
+{
+ "circuit": "multiply_n13",
+ "num_qubits": 13,
+ "config": {
+  "F": 10,
+  "p": 100,
+  "d": 8,
+  "n_modules": 2,
+  "beta": 16,
+  "beta_base": 1,
+  "betas": [
+   1,
+   16
+  ],
+  "lam_facs": [
+   0.0,
+   10.0
+  ],
+  "circ_weight": 2,
+  "objective": "S_tau + lambda * S_0 * (R_meas + circ_weight * R_circ)",
+  "lambda_unit": "fraction of the sub-batch's initial S_tau (S_0) per link",
+  "link_count": "R_meas + circ_weight * R_circ",
+  "n_seeds": 17,
+  "schedule": "ASAP (K=1)",
+  "n_workers": 16,
+  "alpha_base": [
+   1.0,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "alpha_scaling": "alpha_tau -> beta * alpha_tau if R_meas(H) > 0 else alpha_tau"
+ },
+ "N_T": 36,
+ "N_T_simplified": 32,
+ "M0": 1,
+ "module_sizes": [
+  7,
+  6
+ ],
+ "sum_delta": 0,
+ "sum_r_meas_initial": 12,
+ "sum_S0": 27573.080922238845,
+ "S0_per_subbatch": [
+  8528.237104098735,
+  8833.667617166187,
+  8833.667617166187,
+  1377.5085838077357
+ ],
+ "n_subbatches": 4,
+ "n_crossing_subbatches_initial": 2,
+ "tiers": [
+  0,
+  1
+ ],
+ "budgets_local": {
+  "0": 5,
+  "1": 5,
+  "2": 5,
+  "3": 4
+ },
+ "budgets_cross": {
+  "1": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 4
+  },
+  "16": {
+   "0": 4,
+   "1": 4,
+   "2": 2,
+   "3": 5
+  }
+ },
+ "makespan_pre_canon": {
+  "1": 308,
+  "16": 508
+ },
+ "dS": {
+  "definition": "S(beta, lambda=10) / S(beta_base, lambda=0) - 1",
+  "S_base": 26373.268186327336,
+  "S_aware": 27901.945928299636,
+  "pct": 5.7963151596236795
+ },
+ "dT": {
+  "definition": "T(beta, lambda=10) / T(beta, lambda=0) - 1",
+  "T_blind": 508,
+  "T_aware": 308,
+  "pct": -39.37007874015748
+ },
+ "grid": {
+  "1": {
+   "0": {
+    "S": 26373.268186327336,
+    "R_meas": 6,
+    "R_circ": 0,
+    "L": 6,
+    "makespan_post": 308
+   },
+   "10": {
+    "S": 27901.945928299636,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 308
+   }
+  },
+  "16": {
+   "0": {
+    "S": 26373.268186327336,
+    "R_meas": 6,
+    "R_circ": 0,
+    "L": 6,
+    "makespan_post": 508
+   },
+   "10": {
+    "S": 27901.945928299636,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 308
+   }
+  }
+ }
+}

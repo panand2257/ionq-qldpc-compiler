@@ -1,0 +1,122 @@
+[
+  {
+    "circuit_name": "bigadder_n18",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\bigadder_n18\\bigadder_n18.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\bigadder_n18.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "dnn_n16",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\dnn_n16\\dnn_n16.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\dnn_n16.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "gcm_n13",
+    "selected_source_path": "",
+    "copied_path": "",
+    "status": "missing",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "ising_n26",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\ising_n26\\ising_n26.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\ising_n26.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "knn_n25",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\knn_n25\\knn_n25.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\knn_n25.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "multiplier_n15",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\multiplier_n15\\multiplier_n15.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\multiplier_n15.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "multiply_n13",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\multiply_n13\\multiply_n13.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\multiply_n13.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "qf21_n15",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\qf21_n15\\qf21_n15.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\qf21_n15.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "qft_n18",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\qft_n18\\qft_n18.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\qft_n18.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "qram_n20",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\qram_n20\\qram_n20.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\qram_n20.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "sat_n11",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\sat_n11\\sat_n11.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\sat_n11.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "seca_n11",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\seca_n11\\seca_n11.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\seca_n11.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "square_root_n18",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\square_root_n18\\square_root_n18.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\square_root_n18.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "swap_test_n25",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\swap_test_n25\\swap_test_n25.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\swap_test_n25.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  },
+  {
+    "circuit_name": "wstate_n27",
+    "selected_source_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\raw\\QASMBench\\medium\\wstate_n27\\wstate_n27.qasm",
+    "copied_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\medium-size\\wstate_n27.qasm",
+    "status": "selected",
+    "all_candidate_paths": "",
+    "qasmbench_commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+  }
+]

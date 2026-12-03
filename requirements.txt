@@ -1,0 +1,26 @@
+# Python 3.13.13.
+# Exact versions of the packages this repository uses directly.  They are the versions installed when the
+# paper's inputs were transpiled (14-16 Sep 2026) and the v6 runs were made (Oct 2026): no package in the
+# dependency tree was installed or updated after 14 Sep 2026.
+#
+#   pip install -r requirements.txt          # these packages (pip resolves the rest)
+#   pip install -r requirements-lock.txt     # every package in the dependency tree, pinned
+#
+# Compiler pipeline and benchmark transpilation
+qiskit==2.4.1
+numpy==2.4.6
+matplotlib==3.10.9
+pandas==3.0.3
+pygridsynth==2.0.0          # gridsynth (Ross-Selinger) rotation synthesis, used by src/qasmbench_tools
+ortools==9.15.6755          # required: the pipeline imports cp_sat_scheduler (via canonicalization -> clique_shuffler),
+                            # which needs OR-Tools at import time, although the CP-SAT solver itself is never run
+
+# Running the generators in notebooks/ (each builds a notebook and executes it with `jupyter nbconvert`)
+nbformat==5.10.4
+nbconvert==7.17.1
+ipykernel==7.2.0
+ipython==9.14.0
+jupyter_core==5.9.1
+
+# Tests
+pytest==9.0.3

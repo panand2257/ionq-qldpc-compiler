@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>QLDPC Pipeline — FTCircuitBench v6 Master Report (11/14 circuits)</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, sans-serif; margin: 2rem; color: #222; }
+  h1 { font-size: 1.4rem; }
+  table { border-collapse: collapse; margin-top: 1rem; }
+  th, td { border: 1px solid #ccc; padding: 0.4rem 0.8rem; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #f2f2f2; }
+  img { max-width: 100%; height: auto; margin-top: 1.5rem; border: 1px solid #ddd; }
+  a { color: #1a5fb4; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<h1>QLDPC Pipeline Benchmark — FTCircuitBench hamiltonians_5trotter (gridsynth transpiler), v6 (11/14 complete)</h1>
+<p>K=5 Kahn schedule selection; greedy parallelizer depth baseline; F=10 regime only.</p>
+
+<h2>Depth reduction (F,p-independent)</h2>
+<p>Reduction from greedy parallelizer slots to best-Kahn simplified cliques.</p>
+<img src="master_report_depth_chart.png" alt="Depth reduction, completed circuits">
+
+<h2>Space reduction — F=10, p∈{50,100}</h2>
+<p>QLDPC canonicalization space reduction per (F=10, p) factory regime, with d=[8, 16] bars.</p>
+<img src="master_report_chart.png" alt="Space reduction, completed circuits">
+
+<h2>Per-circuit reports</h2>
+<table>
+<tr><th>Circuit</th><th>N_T simplified</th><th>N_greedy</th><th>Cliques (best-Kahn)</th><th>ρ_clique</th><th>Depth reduction</th></tr>
+<tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_1d_9q.html'>ising_1d_9q</a></td><td>2870</td><td>2795</td><td>1627</td><td>1.76</td><td>41.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_2d_9q.html'>ising_2d_9q</a></td><td>4706</td><td>4648</td><td>1807</td><td>2.60</td><td>61.1%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_2d_triangular_9q.html'>ising_2d_triangular_9q</a></td><td>6326</td><td>6228</td><td>2652</td><td>2.39</td><td>57.4%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_1d_36q.html'>ising_1d_36q</a></td><td>13750</td><td>13677</td><td>6852</td><td>2.01</td><td>49.9%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_heisenberg_1d_9q.html'>heisenberg_1d_9q</a></td><td>16116</td><td>16071</td><td>4429</td><td>3.64</td><td>72.4%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_fermi_hubbard_1d_18q.html'>fermi_hubbard_1d_18q</a></td><td>16480</td><td>16237</td><td>7116</td><td>2.32</td><td>56.2%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_2d_36q.html'>ising_2d_36q</a></td><td>20280</td><td>20276</td><td>3675</td><td>5.52</td><td>81.9%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_1d_64q.html'>ising_1d_64q</a></td><td>24446</td><td>24317</td><td>12032</td><td>2.03</td><td>50.5%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_fermi_hubbard_2d_18q.html'>fermi_hubbard_2d_18q</a></td><td>27860</td><td>27532</td><td>12674</td><td>2.20</td><td>54.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_ising_2d_triangular_36q.html'>ising_2d_triangular_36q</a></td><td>28520</td><td>28302</td><td>6776</td><td>4.21</td><td>76.1%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_ftcircuitbench_heisenberg_2d_9q.html'>heisenberg_2d_9q</a></td><td>40548</td><td>40153</td><td>16164</td><td>2.51</td><td>59.7%</td></tr><tr><td>ising_2d_64q</td><td colspan='5'><em>pending</em></td></tr><tr><td>ising_1d_100q</td><td colspan='5'><em>pending</em></td></tr><tr><td>fermi_hubbard_2d_triangular_18q</td><td colspan='5'><em>pending</em></td></tr>
+</table>
+</body>
+</html>

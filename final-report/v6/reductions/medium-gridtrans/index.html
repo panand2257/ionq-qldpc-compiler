@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>QLDPC Pipeline — Medium gridtrans v6 Master Report (14 circuits)</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, sans-serif; margin: 2rem; color: #222; }
+  h1 { font-size: 1.4rem; }
+  table { border-collapse: collapse; margin-top: 1rem; }
+  th, td { border: 1px solid #ccc; padding: 0.4rem 0.8rem; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #f2f2f2; }
+  img { max-width: 100%; height: auto; margin-top: 1.5rem; border: 1px solid #ddd; }
+  a { color: #1a5fb4; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<h1>QLDPC Pipeline Benchmark — Medium Circuits (gridsynth transpiler), v6</h1>
+<p>14 of 14 circuits available.
+K=10 Kahn schedule selection; greedy parallelizer depth baseline; no canonicalization time limit.</p>
+
+<h2>Depth reduction (F,p-independent)</h2>
+<p>Reduction from greedy parallelizer slots to best-Kahn simplified cliques.
+Does not depend on factory regime.</p>
+<img src="master_report_depth_chart.png" alt="Depth reduction, all circuits">
+
+<h2>Space reduction — F×p regime grid</h2>
+<p>QLDPC canonicalization space reduction per (F, p) factory regime, with d=[8, 16] bars.</p>
+<img src="master_report_chart.png" alt="F×p regime grid, all circuits">
+
+<h2>Per-circuit reports</h2>
+<table>
+<tr><th>Circuit</th><th>N_T simplified</th><th>N_greedy</th><th>Cliques (best-Kahn)</th><th>ρ_clique</th><th>Depth reduction</th></tr>
+<tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_multiply_n13.html'>multiply_n13</a></td><td>32</td><td>1</td><td>1</td><td>32.00</td><td>0.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_bigadder_n18.html'>bigadder_n18</a></td><td>64</td><td>13</td><td>11</td><td>5.82</td><td>15.4%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_multiplier_n15.html'>multiplier_n15</a></td><td>70</td><td>10</td><td>9</td><td>7.78</td><td>10.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_qram_n20.html'>qram_n20</a></td><td>96</td><td>10</td><td>5</td><td>19.20</td><td>50.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_sat_n11.html'>sat_n11</a></td><td>126</td><td>34</td><td>30</td><td>4.20</td><td>11.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_square_root_n18.html'>square_root_n18</a></td><td>328</td><td>117</td><td>105</td><td>3.12</td><td>10.3%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_knn_n25.html'>knn_n25</a></td><td>674</td><td>591</td><td>31</td><td>21.74</td><td>94.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_swap_test_n25.html'>swap_test_n25</a></td><td>688</td><td>605</td><td>31</td><td>22.19</td><td>94.9%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_wstate_n27.html'>wstate_n27</a></td><td>1422</td><td>1397</td><td>723</td><td>1.97</td><td>48.2%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_ising_n26.html'>ising_n26</a></td><td>2292</td><td>2252</td><td>134</td><td>17.10</td><td>94.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_qf21_n15.html'>qf21_n15</a></td><td>3648</td><td>3568</td><td>2206</td><td>1.65</td><td>38.2%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_gcm_n13.html'>gcm_n13</a></td><td>11414</td><td>10975</td><td>7525</td><td>1.52</td><td>31.4%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_qft_n18.html'>qft_n18</a></td><td>13805</td><td>13584</td><td>2499</td><td>5.52</td><td>81.6%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_medium_dnn_n16.html'>dnn_n16</a></td><td>22672</td><td>22452</td><td>1842</td><td>12.31</td><td>91.8%</td></tr>
+</table>
+</body>
+</html>

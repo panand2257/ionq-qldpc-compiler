@@ -1,0 +1,4 @@
+# Store every file byte for byte: no line-ending conversion on commit or checkout.
+# The SHA-256 records in PROVENANCE.txt, benchmarks/DATA_PROVENANCE.txt and
+# final-report/RESULTS_PROVENANCE.txt must match the files in every clone, on every OS.
+* -text

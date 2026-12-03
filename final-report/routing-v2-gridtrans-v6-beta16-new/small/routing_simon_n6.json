@@ -1,0 +1,118 @@
+{
+ "circuit": "simon_n6",
+ "num_qubits": 6,
+ "config": {
+  "F": 10,
+  "p": 100,
+  "d": 8,
+  "n_modules": 2,
+  "beta": 16,
+  "beta_base": 1,
+  "betas": [
+   1,
+   16
+  ],
+  "lam_facs": [
+   0.0,
+   10.0
+  ],
+  "circ_weight": 2,
+  "objective": "S_tau + lambda * S_0 * (R_meas + circ_weight * R_circ)",
+  "lambda_unit": "fraction of the sub-batch's initial S_tau (S_0) per link",
+  "link_count": "R_meas + circ_weight * R_circ",
+  "n_seeds": 17,
+  "schedule": "ASAP (K=1)",
+  "n_workers": 16,
+  "alpha_base": [
+   1.0,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "alpha_scaling": "alpha_tau -> beta * alpha_tau if R_meas(H) > 0 else alpha_tau"
+ },
+ "N_T": 14,
+ "N_T_simplified": 0,
+ "M0": 1,
+ "module_sizes": [
+  3,
+  3
+ ],
+ "sum_delta": 0,
+ "sum_r_meas_initial": 0,
+ "sum_S0": 0,
+ "S0_per_subbatch": [],
+ "n_subbatches": 0,
+ "n_crossing_subbatches_initial": 0,
+ "tiers": [],
+ "budgets_local": {
+  "0": 5,
+  "1": 5,
+  "2": 5,
+  "3": 4
+ },
+ "budgets_cross": {
+  "1": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 4
+  },
+  "16": {
+   "0": 4,
+   "1": 4,
+   "2": 2,
+   "3": 5
+  }
+ },
+ "makespan_pre_canon": {
+  "1": 0,
+  "16": 0
+ },
+ "dS": {
+  "definition": "S(beta, lambda=10) / S(beta_base, lambda=0) - 1",
+  "S_base": 0,
+  "S_aware": 0,
+  "pct": null
+ },
+ "dT": {
+  "definition": "T(beta, lambda=10) / T(beta, lambda=0) - 1",
+  "T_blind": 0,
+  "T_aware": 0,
+  "pct": null
+ },
+ "grid": {
+  "1": {
+   "0": {
+    "S": 0,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 0
+   },
+   "10": {
+    "S": 0,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 0
+   }
+  },
+  "16": {
+   "0": {
+    "S": 0,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 0
+   },
+   "10": {
+    "S": 0,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 0
+   }
+  }
+ }
+}

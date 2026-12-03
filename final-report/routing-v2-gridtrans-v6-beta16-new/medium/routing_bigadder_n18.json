@@ -1,0 +1,135 @@
+{
+ "circuit": "bigadder_n18",
+ "num_qubits": 18,
+ "config": {
+  "F": 10,
+  "p": 100,
+  "d": 8,
+  "n_modules": 2,
+  "beta": 16,
+  "beta_base": 1,
+  "betas": [
+   1,
+   16
+  ],
+  "lam_facs": [
+   0.0,
+   10.0
+  ],
+  "circ_weight": 2,
+  "objective": "S_tau + lambda * S_0 * (R_meas + circ_weight * R_circ)",
+  "lambda_unit": "fraction of the sub-batch's initial S_tau (S_0) per link",
+  "link_count": "R_meas + circ_weight * R_circ",
+  "n_seeds": 17,
+  "schedule": "ASAP (K=1)",
+  "n_workers": 16,
+  "alpha_base": [
+   1.0,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "alpha_scaling": "alpha_tau -> beta * alpha_tau if R_meas(H) > 0 else alpha_tau"
+ },
+ "N_T": 96,
+ "N_T_simplified": 64,
+ "M0": 11,
+ "module_sizes": [
+  9,
+  9
+ ],
+ "sum_delta": 43,
+ "sum_r_meas_initial": 64,
+ "sum_S0": 154972.49071788884,
+ "S0_per_subbatch": [
+  19411.061392640353,
+  23837.67649381319,
+  3420.1064140108792,
+  4609.34751177249,
+  12539.749661322576,
+  15046.070974577493,
+  13181.301027162273,
+  11943.297311708902,
+  21948.5241523309,
+  11933.297311708902,
+  9467.669430740656,
+  7634.389036100227
+ ],
+ "n_subbatches": 12,
+ "n_crossing_subbatches_initial": 12,
+ "tiers": [
+  1,
+  2,
+  3
+ ],
+ "budgets_local": {
+  "0": 5,
+  "1": 5,
+  "2": 5,
+  "3": 4
+ },
+ "budgets_cross": {
+  "1": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 4
+  },
+  "16": {
+   "0": 4,
+   "1": 4,
+   "2": 2,
+   "3": 5
+  }
+ },
+ "makespan_pre_canon": {
+  "1": 1132,
+  "16": 5612
+ },
+ "dS": {
+  "definition": "S(beta, lambda=10) / S(beta_base, lambda=0) - 1",
+  "S_base": 98142.52894072053,
+  "S_aware": 123216.57135999537,
+  "pct": 25.54860027544218
+ },
+ "dT": {
+  "definition": "T(beta, lambda=10) / T(beta, lambda=0) - 1",
+  "T_blind": 7112,
+  "T_aware": 7112,
+  "pct": 0.0
+ },
+ "grid": {
+  "1": {
+   "0": {
+    "S": 98142.52894072053,
+    "R_meas": 40,
+    "R_circ": 17,
+    "L": 74,
+    "makespan_post": 1108
+   },
+   "10": {
+    "S": 107587.10339501368,
+    "R_meas": 43,
+    "R_circ": 9,
+    "L": 61,
+    "makespan_post": 1116
+   }
+  },
+  "16": {
+   "0": {
+    "S": 123216.57135999537,
+    "R_meas": 64,
+    "R_circ": 0,
+    "L": 64,
+    "makespan_post": 7112
+   },
+   "10": {
+    "S": 123216.57135999537,
+    "R_meas": 64,
+    "R_circ": 0,
+    "L": 64,
+    "makespan_post": 7112
+   }
+  }
+ }
+}

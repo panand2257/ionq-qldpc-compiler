@@ -1,0 +1,122 @@
+{
+ "circuit": "adder_n4",
+ "num_qubits": 4,
+ "config": {
+  "F": 10,
+  "p": 100,
+  "d": 8,
+  "n_modules": 2,
+  "beta": 16,
+  "beta_base": 1,
+  "betas": [
+   1,
+   16
+  ],
+  "lam_facs": [
+   0.0,
+   10.0
+  ],
+  "circ_weight": 2,
+  "objective": "S_tau + lambda * S_0 * (R_meas + circ_weight * R_circ)",
+  "lambda_unit": "fraction of the sub-batch's initial S_tau (S_0) per link",
+  "link_count": "R_meas + circ_weight * R_circ",
+  "n_seeds": 17,
+  "schedule": "ASAP (K=1)",
+  "n_workers": 16,
+  "alpha_base": [
+   1.0,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "alpha_scaling": "alpha_tau -> beta * alpha_tau if R_meas(H) > 0 else alpha_tau"
+ },
+ "N_T": 8,
+ "N_T_simplified": 8,
+ "M0": 1,
+ "module_sizes": [
+  2,
+  2
+ ],
+ "sum_delta": 0,
+ "sum_r_meas_initial": 4,
+ "sum_S0": 7007.348790575416,
+ "S0_per_subbatch": [
+  7007.348790575416
+ ],
+ "n_subbatches": 1,
+ "n_crossing_subbatches_initial": 1,
+ "tiers": [
+  1
+ ],
+ "budgets_local": {
+  "0": 5,
+  "1": 5,
+  "2": 5,
+  "3": 4
+ },
+ "budgets_cross": {
+  "1": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 4
+  },
+  "16": {
+   "0": 4,
+   "1": 4,
+   "2": 2,
+   "3": 5
+  }
+ },
+ "makespan_pre_canon": {
+  "1": 8,
+  "16": 128
+ },
+ "dS": {
+  "definition": "S(beta, lambda=10) / S(beta_base, lambda=0) - 1",
+  "S_base": 6704.539485515584,
+  "S_aware": 7007.348790575416,
+  "pct": 4.516481791389531
+ },
+ "dT": {
+  "definition": "T(beta, lambda=10) / T(beta, lambda=0) - 1",
+  "T_blind": 128,
+  "T_aware": 8,
+  "pct": -93.75
+ },
+ "grid": {
+  "1": {
+   "0": {
+    "S": 6704.539485515584,
+    "R_meas": 2,
+    "R_circ": 0,
+    "L": 2,
+    "makespan_post": 8
+   },
+   "10": {
+    "S": 7007.348790575416,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 8
+   }
+  },
+  "16": {
+   "0": {
+    "S": 6704.539485515584,
+    "R_meas": 2,
+    "R_circ": 0,
+    "L": 2,
+    "makespan_post": 128
+   },
+   "10": {
+    "S": 7007.348790575416,
+    "R_meas": 0,
+    "R_circ": 0,
+    "L": 0,
+    "makespan_post": 8
+   }
+  }
+ }
+}

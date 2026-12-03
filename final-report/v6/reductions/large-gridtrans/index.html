@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>QLDPC Pipeline — Large gridtrans v6 Master Report (28/31 circuits)</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, sans-serif; margin: 2rem; color: #222; }
+  h1 { font-size: 1.4rem; }
+  table { border-collapse: collapse; margin-top: 1rem; }
+  th, td { border: 1px solid #ccc; padding: 0.4rem 0.8rem; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #f2f2f2; }
+  img { max-width: 100%; height: auto; margin-top: 1.5rem; border: 1px solid #ddd; }
+  a { color: #1a5fb4; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<h1>QLDPC Pipeline Benchmark — Large Circuits (gridsynth transpiler), v6 (28/31 complete)</h1>
+<p>K=5 Kahn schedule selection; greedy parallelizer depth baseline; F=10 regime only.</p>
+
+<h2>Depth reduction (F,p-independent)</h2>
+<p>Reduction from greedy parallelizer slots to best-Kahn simplified cliques.</p>
+<img src="master_report_depth_chart.png" alt="Depth reduction, completed circuits">
+
+<h2>Space reduction — F=10, p∈{50,100}</h2>
+<p>QLDPC canonicalization space reduction per (F=10, p) factory regime, with d=[8, 16] bars.</p>
+<img src="master_report_chart.png" alt="Space reduction, completed circuits">
+
+<h2>Per-circuit reports</h2>
+<table>
+<tr><th>Circuit</th><th>N_T simplified</th><th>N_greedy</th><th>Cliques (best-Kahn)</th><th>ρ_clique</th><th>Depth reduction</th></tr>
+<tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_adder_n28.html'>adder_n28</a></td><td>96</td><td>19</td><td>15</td><td>6.40</td><td>21.1%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_adder_n64.html'>adder_n64</a></td><td>224</td><td>43</td><td>31</td><td>7.23</td><td>27.9%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_adder_n118.html'>adder_n118</a></td><td>416</td><td>79</td><td>55</td><td>7.56</td><td>30.4%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_multiplier_n45.html'>multiplier_n45</a></td><td>634</td><td>130</td><td>125</td><td>5.07</td><td>3.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_knn_n31.html'>knn_n31</a></td><td>895</td><td>790</td><td>31</td><td>28.87</td><td>96.1%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_swap_test_n41.html'>swap_test_n41</a></td><td>1220</td><td>1081</td><td>35</td><td>34.86</td><td>96.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_knn_n41.html'>knn_n41</a></td><td>1222</td><td>1083</td><td>35</td><td>34.91</td><td>96.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_adder_n433.html'>adder_n433</a></td><td>1536</td><td>289</td><td>195</td><td>7.88</td><td>32.5%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_multiplier_n75.html'>multiplier_n75</a></td><td>1774</td><td>394</td><td>383</td><td>4.63</td><td>2.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_wstate_n36.html'>wstate_n36</a></td><td>2014</td><td>1977</td><td>1025</td><td>1.96</td><td>48.2%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_knn_n67.html'>knn_n67</a></td><td>2167</td><td>1936</td><td>35</td><td>61.91</td><td>98.2%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_swap_test_n83.html'>swap_test_n83</a></td><td>2803</td><td>2516</td><td>37</td><td>75.76</td><td>98.5%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_ising_n34.html'>ising_n34</a></td><td>3128</td><td>3075</td><td>134</td><td>23.34</td><td>95.6%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_ising_n42.html'>ising_n42</a></td><td>3978</td><td>3914</td><td>143</td><td>27.82</td><td>96.3%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_swap_test_n115.html'>swap_test_n115</a></td><td>4063</td><td>3664</td><td>39</td><td>104.18</td><td>98.9%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_knn_n129.html'>knn_n129</a></td><td>4694</td><td>4247</td><td>41</td><td>114.49</td><td>99.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_qugan_n39.html'>qugan_n39</a></td><td>5029</td><td>4869</td><td>1849</td><td>2.72</td><td>62.0%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_wstate_n76.html'>wstate_n76</a></td><td>5032</td><td>4960</td><td>2516</td><td>2.00</td><td>49.3%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_dnn_n33.html'>dnn_n33</a></td><td>5926</td><td>5766</td><td>1819</td><td>3.26</td><td>68.5%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_ising_n66.html'>ising_n66</a></td><td>6782</td><td>6677</td><td>149</td><td>45.52</td><td>97.8%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_wstate_n118.html'>wstate_n118</a></td><td>8270</td><td>8169</td><td>4110</td><td>2.01</td><td>49.7%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_dnn_n51.html'>dnn_n51</a></td><td>9951</td><td>9699</td><td>2916</td><td>3.41</td><td>69.9%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_qugan_n71.html'>qugan_n71</a></td><td>10239</td><td>9938</td><td>3739</td><td>2.74</td><td>62.4%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_ising_n98.html'>ising_n98</a></td><td>10812</td><td>10645</td><td>159</td><td>68.00</td><td>98.5%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_knn_n341.html'>knn_n341</a></td><td>13852</td><td>12663</td><td>49</td><td>282.69</td><td>99.6%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_swap_test_n361.html'>swap_test_n361</a></td><td>14632</td><td>13373</td><td>45</td><td>325.16</td><td>99.7%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_qugan_n111.html'>qugan_n111</a></td><td>17123</td><td>16649</td><td>6303</td><td>2.72</td><td>62.1%</td></tr><tr><td><a href='qldpc_pipeline_dp_asap_gridtrans_demo_large_qft_n29.html'>qft_n29</a></td><td>36070</td><td>35536</td><td>5030</td><td>7.17</td><td>85.8%</td></tr><tr><td>qft_n63</td><td colspan='5'><em>pending</em></td></tr><tr><td>qugan_n395</td><td colspan='5'><em>pending</em></td></tr><tr><td>QV_n32</td><td colspan='5'><em>pending</em></td></tr>
+</table>
+</body>
+</html>

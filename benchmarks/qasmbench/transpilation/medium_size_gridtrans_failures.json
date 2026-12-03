@@ -1,0 +1,3 @@
+{
+  "seca_n11": "ValueError: seca_n11.qasm: has mid-circuit measurement(s); rejected."
+}

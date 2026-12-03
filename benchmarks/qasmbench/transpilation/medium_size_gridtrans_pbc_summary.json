@@ -1,0 +1,523 @@
+[
+  {
+    "circuit_name": "bigadder_n18",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\bigadder_n18.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\bigadder_n18.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 274,
+    "output_total_ops": 274,
+    "input_num_qubits": 18,
+    "output_num_qubits": 18,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "x": 8,
+      "cx": 130,
+      "h": 32,
+      "tdg": 48,
+      "t": 48,
+      "s": 8
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "dnn_n16",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\dnn_n16.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\dnn_n16.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 62720,
+    "output_total_ops": 62720,
+    "input_num_qubits": 16,
+    "output_num_qubits": 16,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "t": 22816,
+      "h": 24560,
+      "s": 13616,
+      "x": 224,
+      "sdg": 960,
+      "cx": 384,
+      "z": 160
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "gcm_n13",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\gcm_n13.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\gcm_n13.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 32246,
+    "output_total_ops": 32246,
+    "input_num_qubits": 13,
+    "output_num_qubits": 13,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "z": 409,
+      "sdg": 493,
+      "h": 12087,
+      "s": 6476,
+      "t": 11607,
+      "cx": 762,
+      "tdg": 259,
+      "x": 153
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "ising_n26",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\ising_n26.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\ising_n26.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 6239,
+    "output_total_ops": 6239,
+    "input_num_qubits": 26,
+    "output_num_qubits": 26,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "z": 26,
+      "sdg": 26,
+      "h": 2414,
+      "s": 1382,
+      "t": 2306,
+      "x": 35,
+      "cx": 50
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "knn_n25",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\knn_n25.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\knn_n25.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 1949,
+    "output_total_ops": 1949,
+    "input_num_qubits": 25,
+    "output_num_qubits": 25,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "h": 705,
+      "sdg": 36,
+      "t": 650,
+      "s": 403,
+      "x": 11,
+      "cx": 96,
+      "tdg": 36,
+      "z": 12
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "multiplier_n15",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\multiplier_n15.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\multiplier_n15.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 476,
+    "output_total_ops": 476,
+    "input_num_qubits": 15,
+    "output_num_qubits": 15,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "h": 34,
+      "cx": 222,
+      "tdg": 102,
+      "x": 4,
+      "t": 102,
+      "s": 8,
+      "sdg": 2,
+      "z": 2
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "multiply_n13",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\multiply_n13.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\multiply_n13.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 97,
+    "output_total_ops": 95,
+    "input_num_qubits": 13,
+    "output_num_qubits": 13,
+    "barriers_removed": 2,
+    "output_gate_histogram": {
+      "x": 4,
+      "h": 12,
+      "cx": 40,
+      "tdg": 18,
+      "t": 18,
+      "s": 3
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower.",
+      "Removed 2 barrier(s)."
+    ]
+  },
+  {
+    "circuit_name": "qf21_n15",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\qf21_n15.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\qf21_n15.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 9636,
+    "output_total_ops": 9635,
+    "input_num_qubits": 15,
+    "output_num_qubits": 15,
+    "barriers_removed": 3,
+    "output_gate_histogram": {
+      "h": 3807,
+      "x": 35,
+      "cx": 115,
+      "tdg": 21,
+      "t": 3697,
+      "z": 4,
+      "sdg": 5,
+      "s": 1951
+    },
+    "notes": [
+      "Lowered gate(s) outside PBC basis: ['cz']",
+      "Removed 3 barrier(s)."
+    ]
+  },
+  {
+    "circuit_name": "qft_n18",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\qft_n18.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\qft_n18.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 35884,
+    "output_total_ops": 35884,
+    "input_num_qubits": 18,
+    "output_num_qubits": 18,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "h": 14265,
+      "t": 13966,
+      "cx": 306,
+      "tdg": 17,
+      "s": 7206,
+      "x": 124
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "qram_n20",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\qram_n20.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\qram_n20.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 296,
+    "output_total_ops": 296,
+    "input_num_qubits": 20,
+    "output_num_qubits": 20,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "x": 5,
+      "h": 26,
+      "cx": 136,
+      "tdg": 60,
+      "t": 68,
+      "z": 1
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "sat_n11",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\sat_n11.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\sat_n11.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 615,
+    "output_total_ops": 615,
+    "input_num_qubits": 11,
+    "output_num_qubits": 11,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "h": 67,
+      "x": 26,
+      "cx": 252,
+      "tdg": 126,
+      "t": 130,
+      "s": 7,
+      "z": 6,
+      "y": 1
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "square_root_n18",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\square_root_n18.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\square_root_n18.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 2031,
+    "output_total_ops": 2031,
+    "input_num_qubits": 18,
+    "output_num_qubits": 18,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "h": 194,
+      "cx": 898,
+      "x": 94,
+      "tdg": 390,
+      "t": 390,
+      "s": 65
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "swap_test_n25",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\swap_test_n25.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\swap_test_n25.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 2030,
+    "output_total_ops": 2030,
+    "input_num_qubits": 25,
+    "output_num_qubits": 25,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "h": 720,
+      "s": 428,
+      "sdg": 60,
+      "t": 664,
+      "x": 14,
+      "cx": 96,
+      "tdg": 36,
+      "z": 12
+    },
+    "notes": [
+      "All gates already in PBC_COMPATIBLE_BASIS; nothing to lower."
+    ]
+  },
+  {
+    "circuit_name": "wstate_n27",
+    "input_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-gridtrans\\medium-size\\wstate_n27.qasm",
+    "output_path": "C:\\Users\\pratyush.anand\\Documents\\benchmark_circuits\\benchmarks\\qasmbench\\clifford-t-pbc-gridtrans\\medium-size\\wstate_n27.qasm",
+    "status": "success",
+    "error": null,
+    "qiskit_version": "2.4.1",
+    "basis_gates": [
+      "id",
+      "x",
+      "y",
+      "z",
+      "h",
+      "s",
+      "sdg",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "input_total_ops": 4008,
+    "output_total_ops": 4060,
+    "input_num_qubits": 27,
+    "output_num_qubits": 27,
+    "barriers_removed": 0,
+    "output_gate_histogram": {
+      "sdg": 52,
+      "h": 1636,
+      "tdg": 1,
+      "s": 858,
+      "t": 1441,
+      "x": 20,
+      "cx": 52
+    },
+    "notes": [
+      "Lowered gate(s) outside PBC basis: ['cz']"
+    ]
+  }
+]

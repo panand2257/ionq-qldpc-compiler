@@ -1,0 +1,16 @@
+circuit_name,transpile_status,input_total_ops,output_total_ops,input_qubits,output_qubits,input_clifford_gates_raw,output_clifford_gates_raw,input_t_like,output_t_like,output_t,output_tdg,input_param_rotations,output_param_rotations,input_measurements,stripped_terminal_measurements,output_measurements,output_unknown_or_unsupported,directly_clifford_t_compatible_raw_after_transpile,requires_arbitrary_angle_synthesis_before,num_exact_angle_rotations,num_approximate_angle_rotations,all_rotations_exact,transpilation_runtime_sec,error
+bigadder_n18,success,21,274.0,18,18.0,10,178.0,0,96.0,48.0,48.0,0,0.0,9,9,0.0,0.0,True,False,0,0,True,0.044953,
+dnn_n16,success,2032,66648.0,16,16.0,384,29792.0,0,36856.0,19088.0,17768.0,1632,0.0,16,16,0.0,0.0,True,True,320,336,False,1.754928,
+gcm_n13,success,3149,43795.0,13,13.0,768,19436.0,0,24359.0,12370.0,11989.0,1522,0.0,1,1,0.0,0.0,True,True,872,217,False,1.381437,
+ising_n26,success,307,13618.0,26,26.0,128,6042.0,0,7576.0,3809.0,3767.0,152,0.0,26,26,0.0,0.0,True,True,0,75,False,0.330069,
+knn_n25,success,39,4487.0,25,25.0,2,2004.0,0,2483.0,1261.0,1222.0,24,0.0,1,1,0.0,0.0,True,True,12,24,False,0.118088,
+multiplier_n15,success,73,476.0,15,15.0,34,272.0,0,204.0,102.0,102.0,0,0.0,3,3,0.0,0.0,True,False,0,0,True,0.008787,
+multiply_n13,success,21,95.0,13,13.0,8,59.0,0,36.0,18.0,18.0,0,0.0,4,4,0.0,0.0,True,False,0,0,True,0.00548,
+qf21_n15,success,79,17339.0,15,15.0,24,7791.0,0,9548.0,4774.0,4774.0,45,0.0,3,3,0.0,0.0,True,True,23,108,False,0.463476,
+qft_n18,success,802,45769.0,18,18.0,324,20658.0,0,25111.0,12564.0,12547.0,459,0.0,18,18,0.0,0.0,True,True,51,408,False,1.177556,
+qram_n20,success,45,296.0,20,20.0,21,168.0,0,128.0,68.0,60.0,0,0.0,4,4,0.0,0.0,True,False,0,0,True,0.007109,
+sat_n11,success,95,615.0,11,11.0,49,359.0,0,256.0,130.0,126.0,0,0.0,4,4,0.0,0.0,True,False,0,0,True,0.010706,
+seca_n11,failed,80,,11,,62,,0,,,,0,,3,0,,,False,False,0,0,False,0.000734,Circuit has mid-circuit measurement(s); rejected because fail_on_mid_circuit_measurement=True.
+square_root_n18,success,558,2031,18,18,350,1251,0,780,390,390,0,0,13,13,0,0,True,False,0,0,True,0.060287,REPAIRED: 65 no-op reset(s) removed (verified fidelity=1.0000000000); see scripts/repair_square_root_n18.py
+swap_test_n25,success,39,5134.0,25,25.0,2,2356.0,0,2778.0,1400.0,1378.0,24,0.0,1,1,0.0,0.0,True,True,12,24,False,0.12592,
+wstate_n27,success,133,10913.0,27,27.0,53,4849.0,0,6064.0,3106.0,2958.0,52,0.0,27,27,0.0,0.0,True,True,2,50,False,0.262406,

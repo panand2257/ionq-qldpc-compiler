@@ -1,0 +1,131 @@
+{
+ "circuit": "adder_n10",
+ "num_qubits": 10,
+ "config": {
+  "F": 10,
+  "p": 100,
+  "d": 8,
+  "n_modules": 2,
+  "beta": 16,
+  "beta_base": 1,
+  "betas": [
+   1,
+   16
+  ],
+  "lam_facs": [
+   0.0,
+   10.0
+  ],
+  "circ_weight": 2,
+  "objective": "S_tau + lambda * S_0 * (R_meas + circ_weight * R_circ)",
+  "lambda_unit": "fraction of the sub-batch's initial S_tau (S_0) per link",
+  "link_count": "R_meas + circ_weight * R_circ",
+  "n_seeds": 17,
+  "schedule": "ASAP (K=1)",
+  "n_workers": 16,
+  "alpha_base": [
+   1.0,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "alpha_scaling": "alpha_tau -> beta * alpha_tau if R_meas(H) > 0 else alpha_tau"
+ },
+ "N_T": 48,
+ "N_T_simplified": 32,
+ "M0": 7,
+ "module_sizes": [
+  5,
+  5
+ ],
+ "sum_delta": 22,
+ "sum_r_meas_initial": 32,
+ "sum_S0": 74820.81178566442,
+ "S0_per_subbatch": [
+  19411.061392640353,
+  6414.231272893148,
+  3420.1064140108792,
+  4609.34751177249,
+  12539.749661322576,
+  11933.297311708902,
+  9467.669430740656,
+  7025.348790575416
+ ],
+ "n_subbatches": 8,
+ "n_crossing_subbatches_initial": 8,
+ "tiers": [
+  1,
+  2,
+  3
+ ],
+ "budgets_local": {
+  "0": 5,
+  "1": 5,
+  "2": 5,
+  "3": 4
+ },
+ "budgets_cross": {
+  "1": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 4
+  },
+  "16": {
+   "0": 4,
+   "1": 4,
+   "2": 2,
+   "3": 5
+  }
+ },
+ "makespan_pre_canon": {
+  "1": 732,
+  "16": 3212
+ },
+ "dS": {
+  "definition": "S(beta, lambda=10) / S(beta_base, lambda=0) - 1",
+  "S_base": 44881.39601447122,
+  "S_aware": 55338.12827487672,
+  "pct": 23.29858959162926
+ },
+ "dT": {
+  "definition": "T(beta, lambda=10) / T(beta, lambda=0) - 1",
+  "T_blind": 4712,
+  "T_aware": 4712,
+  "pct": 0.0
+ },
+ "grid": {
+  "1": {
+   "0": {
+    "S": 44881.39601447122,
+    "R_meas": 18,
+    "R_circ": 9,
+    "L": 36,
+    "makespan_post": 708
+   },
+   "10": {
+    "S": 47269.29844937305,
+    "R_meas": 18,
+    "R_circ": 6,
+    "L": 30,
+    "makespan_post": 708
+   }
+  },
+  "16": {
+   "0": {
+    "S": 55338.12827487672,
+    "R_meas": 32,
+    "R_circ": 0,
+    "L": 32,
+    "makespan_post": 4712
+   },
+   "10": {
+    "S": 55338.12827487672,
+    "R_meas": 32,
+    "R_circ": 0,
+    "L": 32,
+    "makespan_post": 4712
+   }
+  }
+ }
+}

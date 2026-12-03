@@ -1,0 +1,26 @@
+# Python and tools
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Run outputs: every generator run writes notebooks-<tag>/ and final-report/<tag>/ (or
+# final-report/<subdir>-<tag>/). Only the paper's result sets are kept in the repository.
+/notebooks-*/
+/final-report/*
+!/final-report/v6/
+!/final-report/routing-v2-gridtrans-v6-beta16-new/
+!/final-report/routing-new-obj-v5/
+!/final-report/RESULTS_PROVENANCE.txt
+
+# Figures written by the figure scripts
+/figures/*
+!/figures/.gitkeep
+
+# Logs written by the batch runners
+*.log
+
+# QASMBench clone made by the fetch scripts (the selected circuits are kept in benchmarks/qasmbench/*-size/)
+/benchmarks/qasmbench/raw/
