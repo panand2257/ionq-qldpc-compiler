@@ -130,3 +130,13 @@ d566f1d69d7e8699f93f9e9d01e616090f4576ecf131c3bdb248bab7890ad19e  tests/test_lay
 840a914400d7505ec071e9716f7b76f476aa7c205e9765aad670ac3bfd7cc592  tests/test_third_pass_parallel_layers.py
 b71892c18f39ae834d0c923bdf7e935e8edb8acd1c1610cbc66baa51a2035611  tests/test_efficient_policy_a.py
 3bdb7f7b720a51f33502ed287f3696953acb37a11876b67bc8642e96a208e544  policy_a_left_sweep.py
+
+# == Modified copies of Source A (example notebooks): executed notebooks of the paper's v6 runs, from the
+#    Cliff_to_PBC working tree, notebooks-v6/reductions/<set>/<same file name>. Only two source lines changed
+#    per notebook: ROOT (now the repository folder, found by searching upward for PROVENANCE.txt) and the
+#    input-circuit root (benchmark_circuits -> ROOT). All outputs are unchanged.
+#    Format: <sha256 in this repo>  <path>  <sha256 of the unmodified source file>
+4eead3e435673a0da214f61df3f0af56c79e469482a16c50c5f7eb8d6d6e54bf  examples/qldpc_pipeline_dp_asap_gridtrans_demo_toffoli_n3.ipynb  b1c72e4e5ad6b65242d20fa9b7ad68cdc64639a6f1891be310fd3590614e69e4
+25561f83adbed0509e8e1ecf0c3db692f2f9621e1a996189046d0582f1b29b2a  examples/qldpc_pipeline_dp_asap_gridtrans_demo_medium_qram_n20.ipynb  5f4d55ba2e81c23adeec54d6ae9ca84de382e96a54e787dd3d86454fc4cac26a
+0b22d4f9a238fd104045e1143f6254a8b609cc98381e8572ad48362a2b666cdb  examples/qldpc_pipeline_dp_asap_gridtrans_demo_large_multiplier_n45.ipynb  53a2b4fe3992b3c15e558df8f0bf8804f32033b5de940a918a2d095f82ffd70e
+e3c0fce6b5dd0d41982ead17d394995a66aadd103caff0c8146647267924c89a  examples/qldpc_pipeline_dp_asap_ftcircuitbench_ising_1d_9q.ipynb  d95ed86402d1f0d64355c0c433df61151060ad12143ca19617012a706925de67

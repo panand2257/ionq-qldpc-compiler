@@ -12,12 +12,12 @@ Quantum Compiler* (2026). Proprietary and confidential, © 2026 IonQ, Inc.
 Pipeline: Clifford+T circuit → Pauli product rotations (PPRs) → every Clifford moved to the end → minimum-depth
 schedules → cliques batched under the magic-state supply → slack-aware canonicalization → one report per circuit.
 Which module does which stage: `INDEX.md` Sections 1 and 3.1. Names such as `v6`, `gridtrans`, `fullsel`,
-`beta16-new`: `INDEX.md` Section 8.
+`beta16-new`: `INDEX.md` Section 8. A worked, cell-by-cell run of the whole pipeline: `examples/` (executed notebooks).
 
 ## Hard rules
 
 1. **Do not edit the copied code.** `PROVENANCE.txt` records the SHA-256 of every code file: 74 are byte-identical
-   to the versions that produced the paper, 27 carry only the changes recorded there (`INDEX.md` Section 6). Put
+   to the versions that produced the paper, 31 carry only the changes recorded there (`INDEX.md` Section 6). Put
    new behaviour in new files. If a change to a listed file seems necessary, ask the user first.
 2. **Do not overwrite the paper's results.** `final-report/v6/`, `final-report/routing-v2-gridtrans-v6-beta16-new/`
    and `final-report/routing-new-obj-v5/` are the paper's data. Always run a generator with a circuit name and a

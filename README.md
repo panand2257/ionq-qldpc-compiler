@@ -155,6 +155,7 @@ python -B -m pytest -p no:cacheprovider -q
 | Folder | Contents |
 |---|---|
 | repository root, `visualization/`, `scripts/` | the compiler and its routing-aware variant |
+| `examples/` | four executed notebooks that walk through the whole compiler cell by cell (one circuit per benchmark set), as produced by the paper's runs; see `examples/README.md` |
 | `notebooks/` | Python scripts, not notebooks: generators that run the pipeline, the batch runners used for the paper, figure scripts. Each run writes its executed notebook to `notebooks-<tag>/`; the paper runs' notebooks are not included (their HTML exports are in `final-report/`). |
 | `scripts/`, `src/qasmbench_tools/` | fetching and transpiling the benchmark circuits (gridsynth) |
 | `benchmarks/` | QASMBench and FTCircuitBench circuits at every preparation stage |

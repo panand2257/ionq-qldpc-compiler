@@ -71,6 +71,7 @@ ionq-qldpc-compiler/
   visualization/          drawing helpers for PPR layers
   scripts/                routing modules + benchmark fetch/transpile scripts
   src/qasmbench_tools/    library used by the benchmark scripts
+  examples/               four executed notebooks of the paper's runs, one circuit per set (examples/README.md)
   notebooks/              Python scripts, not notebooks: generators (run the pipeline), batch runners,
                           figure scripts
   notebooks-<tag>/        not shipped; created when you run a generator (one executed notebook per run)
@@ -390,7 +391,7 @@ transpilation, 18 T-like PPRs, and a full report at all 8 (F, p, d) points.
 
 - **Code.** `PROVENANCE.txt` lists the SHA-256 of every code file and the project it came from: the
   `Cliff_to_PBC` working tree as of 3 Dec 2026 (several of these files were never committed there), or
-  `benchmark_circuits` (not a git repository). 74 files are byte-identical copies. 27 files carry recorded
+  `benchmark_circuits` (not a git repository). 74 files are byte-identical copies. 31 files carry recorded
   changes, each listed with its own hash and the hash of the original:
   - the 8 generators: the four hard-coded folder lines (the generator's own root, the root written into the
     notebook, and the input-circuit root) now point to the repository;
@@ -398,7 +399,9 @@ transpilation, 18 T-like PPRs, and a full report at all 8 (F, p, d) points.
   - the 10 figure scripts: the lines that read results or save figures now use `final-report/` and `figures/`
     in this repository. In addition, `plot_small_depth_space_v6.py` no longer prints a one-off "values changed
     from v5 to v6" list (4 lines and a comment); that printout read older reports that are not shipped and did
-    not affect the figure.
+    not affect the figure;
+  - the 4 example notebooks (`examples/`, executed notebooks of the paper runs): two lines each, the repository
+    root and the input-circuit root; all outputs unchanged.
 - **Inputs.** `benchmarks/DATA_PROVENANCE.txt`. Re-running the transpilation scripts reproduces every
   shipped input file byte for byte (checked for all four sets).
 - **Results.** `final-report/RESULTS_PROVENANCE.txt`. Re-running circuits reproduces the shipped report text
