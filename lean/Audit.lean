@@ -71,3 +71,37 @@ open QLDPC.Timing QLDPC.Surgery QLDPC.Surgery.Clique
 #print axioms QLDPC.Pauli.S_conj
 #print axioms QLDPC.Pauli.hLetter_bits
 #print axioms QLDPC.Pauli.sLetter_bits
+
+-- Item 3: scheduling (fully qualified names)
+#print axioms QLDPC.Schedule.prod_eq_of_respects
+#print axioms QLDPC.Schedule.schedOrder_perm
+#print axioms QLDPC.Schedule.schedOrder_prod
+#print axioms QLDPC.Schedule.schedule_prod
+#print axioms QLDPC.Schedule.slot_pairwise_commute
+#print axioms QLDPC.Schedule.slot_perm_prod
+#print axioms QLDPC.Schedule.rot_commute_rot
+#print axioms QLDPC.Schedule.pauli_schedule_prod
+#print axioms QLDPC.Schedule.chain_dp
+#print axioms QLDPC.Schedule.Chain.le_dp
+#print axioms QLDPC.Schedule.M0_eq_longest_chain
+#print axioms QLDPC.Schedule.dp_le_of_valid
+#print axioms QLDPC.Schedule.M0_le_of_valid
+#print axioms QLDPC.Schedule.asap_valid
+#print axioms QLDPC.Schedule.asap_lt_M0
+#print axioms QLDPC.Schedule.asap_slot_nonempty
+#print axioms QLDPC.Schedule.dp_add_dpRev_le
+#print axioms QLDPC.Schedule.asap_le_alap
+#print axioms QLDPC.Schedule.alap_lt_M0
+#print axioms QLDPC.Schedule.alap_lt_of_anti
+#print axioms QLDPC.Schedule.kahn_placed
+#print axioms QLDPC.Schedule.kahnA_valid
+#print axioms QLDPC.Schedule.kahnA_window
+#print axioms QLDPC.Schedule.kahnA_makespan
+#print axioms QLDPC.Schedule.greedy_valid
+#print axioms QLDPC.Schedule.M0_le_greedy
+#print axioms QLDPC.Schedule.simplifyAxis_survivor
+#print axioms QLDPC.Schedule.simplifyAxis_count
+#print axioms QLDPC.Schedule.prod_same_axis
+#print axioms QLDPC.Schedule.axis_prod
+#print axioms QLDPC.Schedule.perm_groupBy
+#print axioms QLDPC.Schedule.slot_simplify

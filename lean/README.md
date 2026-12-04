@@ -16,9 +16,9 @@ A theorem is "proven" only when Lean accepts it with no `sorry` (Lean's marker f
 | 6 | `QLDPC/Surgery/Tiers.lean` | Definition 1 (tiers 0-3), classifier = lowest satisfied tier, tier table | **proven** (15 theorems) |
 | 1 | `QLDPC/Pauli/Basic.lean` | Pauli words with phases: product, commutation, symplectic form | **proven** (9 theorems) |
 | 1 | `QLDPC/Pauli/Clifford.lean` | rotations and quarter-turns; Clifford frame (`conjugate_pauli`, `absorb`); S, H, CNOT column rules | **proven** (63 theorems) |
-| 3 | `QLDPC/Schedule/Reorder.lean` | reordering that respects anticommutation preserves the product | not started |
-| 3 | `QLDPC/Schedule/CriticalPath.lean` | M0 = longest anticommuting chain = minimum depth; Kahn schedules reach M0; greedy >= M0 | not started |
-| 3 | `QLDPC/Schedule/Simplify.lean` | within-slot `T.T = S`, `T.T^dagger = I` | not started |
+| 3 | `QLDPC/Schedule/Reorder.lean` | reordering that respects anticommutation preserves the product | **proven** (11 theorems) |
+| 3 | `QLDPC/Schedule/CriticalPath.lean` | M0 = longest anticommuting chain = minimum depth; Kahn schedules reach M0; greedy >= M0 | **proven** (34 theorems) |
+| 3 | `QLDPC/Schedule/Simplify.lean` | within-slot `T.T = S`, `T.T^dagger = I` | **proven** (9 theorems) |
 | 4 | `QLDPC/Surgery/Recombination.lean` | row operations preserve the joint measurement | not started |
 | 5 | `QLDPC/Surgery/Canonicalization.lean` | canonicalization keeps the clique commuting; final single-Z form | not started |
 | 2 | `QLDPC/Rotation/Rewrite.lean` | Clifford quarter-turn past a rotation (Rules 1.1-2.2) | not started |
@@ -72,7 +72,32 @@ qubits):
   of the quarter-turn products `Z_q`, `Z_q X_q Z_q` and `C(Z_c, X_t)` (`sColumn_eq`, `hColumn_eq`, `cnotColumn_eq`),
   and the S and H matrices act on the letters in the same way (`S_conj`, `H_conj`, `sLetter_bits`, `hLetter_bits`).
 
+**Item 3, scheduling** (rotations `0, ..., N-1` in sequence order; a DAG edge `i → j` when `i < j` and they
+anticommute):
+- any rearrangement that keeps every anticommuting pair in its original order has the same product
+  (`prod_eq_of_respects`); so a valid slot assignment (the check in `validate_min_depth_schedule`), executed slot by
+  slot, is the same circuit (`schedule_prod`, `pauli_schedule_prod`), the rotations inside one slot commute, and
+  their order inside the slot does not matter (`slot_pairwise_commute`, `slot_perm_prod`);
+- `dp` of `compute_asap_slots` is the length of the longest anticommuting chain ending at each rotation, so `M0` is
+  the longest chain (`chain_dp`, `Chain.le_dp`, `M0_eq_longest_chain`); every valid schedule places each rotation
+  no earlier than its ASAP slot and uses at least `M0` slots (`dp_le_of_valid`, `M0_le_of_valid`); the ASAP
+  schedule is valid and fills exactly slots `0, ..., M0-1` (`asap_valid`, `asap_lt_M0`, `asap_slot_nonempty`);
+- the ALAP windows of `compute_asap_alap_windows` are non-empty and ordered along every edge (`asap_le_alap`,
+  `alap_lt_M0`, `alap_lt_of_anti`); every schedule of `_deterministic_greedy_kahn_schedule` places every rotation,
+  is valid, stays in its window and uses exactly `M0` slots (`kahn_placed`, `kahnA_valid`, `kahnA_window`,
+  `kahnA_makespan`). This is proven for every choice of optional rotations, hence for every `alpha` and
+  tie-breaking ("every Kahn candidate attains M0");
+- `greedy_parallel_slots` is valid, so it never uses fewer than `M0` slots (`greedy_valid`, `M0_le_greedy`);
+- in `simplify_asap_slots`, per axis at most one T-like rotation survives and every rotation is cancelled, merged
+  or surviving (`simplifyAxis_survivor`, `simplifyAxis_count`); the slot's product equals, axis by axis, the
+  surviving T-like rotation times the merged `S` / `S^dagger` quarter-turns (`axis_prod`, `slot_simplify`).
+
 Modelling notes: the Pauli-rotation branch is modelled at `qiskit_angle = +π` (`-π` gives the same conjugation).
+In the Kahn model the `in_degree` bookkeeping is represented by its meaning (a rotation is ready when all its
+predecessors are placed), and the `alpha` rule by an arbitrary choice among the optional rotations. The DP
+recurrences are taken from the code's loops (`dp[j] = max(dp[i] + 1)` over predecessors, starting from 1).
+In `simplify_asap_slots` the merged quarter-turns are not in the returned T-like list; they are applied in place
+in their slot, which is what `slot_simplify` states.
 The docstrings of `conjugate_pauli` ("F · P · F†") and `absorb` ("F → F · R_Q") hold when `F` is read as `C⁻¹`;
 the code itself computes `C⁻¹ P C`, as proven above.
 
