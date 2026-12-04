@@ -38,3 +38,36 @@ open QLDPC.Timing QLDPC.Surgery QLDPC.Surgery.Clique
 #print axioms tier_table
 #print axioms tier_table_t_T
 #print axioms exTier1_not_regular
+
+-- Item 1a: Pauli algebra (fully qualified names)
+#print axioms QLDPC.Pauli.σ_mul
+#print axioms QLDPC.Pauli.σ_comm
+#print axioms QLDPC.Pauli.tensor_mul
+#print axioms QLDPC.Pauli.toMatrix_mul
+#print axioms QLDPC.Pauli.toMatrix_comm
+#print axioms QLDPC.Pauli.parity_eq_symplectic
+#print axioms QLDPC.Pauli.multiplyPhase_eq
+
+-- Item 1b: Clifford conjugation and the Clifford frame
+#print axioms QLDPC.Pauli.rot_mul_rot
+#print axioms QLDPC.Pauli.rot_neg_mul_rot
+#print axioms QLDPC.Pauli.rot_conj_of_commute
+#print axioms QLDPC.Pauli.rot_conj_of_anticommute
+#print axioms QLDPC.Pauli.qt_conj_of_anticommute
+#print axioms QLDPC.Pauli.pauli_conj_of_anticommute
+#print axioms QLDPC.Pauli.toMatrix_mul_self
+#print axioms QLDPC.Pauli.conjugatePauli_spec
+#print axioms QLDPC.Pauli.parity_single
+#print axioms QLDPC.Pauli.absorb_spec
+#print axioms QLDPC.Pauli.absorbPauli_spec
+#print axioms QLDPC.Pauli.represents_foldl
+#print axioms QLDPC.Pauli.circuitInv_mul_circuitOp
+#print axioms QLDPC.Pauli.frame_after
+#print axioms QLDPC.Pauli.absorbRow_bits
+#print axioms QLDPC.Pauli.sColumn_eq
+#print axioms QLDPC.Pauli.hColumn_eq
+#print axioms QLDPC.Pauli.cnotColumn_eq
+#print axioms QLDPC.Pauli.H_conj
+#print axioms QLDPC.Pauli.S_conj
+#print axioms QLDPC.Pauli.hLetter_bits
+#print axioms QLDPC.Pauli.sLetter_bits

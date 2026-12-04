@@ -14,8 +14,8 @@ A theorem is "proven" only when Lean accepts it with no `sorry` (Lean's marker f
 |---|---|---|---|
 | 7 | `QLDPC/Timing/Budget.lean` | Clifford depth budget, sub-batch count, equal-budget regimes | **proven** (12 theorems) |
 | 6 | `QLDPC/Surgery/Tiers.lean` | Definition 1 (tiers 0-3), classifier = lowest satisfied tier, tier table | **proven** (15 theorems) |
-| 1 | `QLDPC/Pauli/Basic.lean` | binary symplectic Paulis with phases, product, commutation | not started |
-| 1 | `QLDPC/Pauli/Clifford.lean` | conjugation by H, S, CNOT, quarter-turns; column-update rules; Clifford frame | not started |
+| 1 | `QLDPC/Pauli/Basic.lean` | Pauli words with phases: product, commutation, symplectic form | **proven** (9 theorems) |
+| 1 | `QLDPC/Pauli/Clifford.lean` | rotations and quarter-turns; Clifford frame (`conjugate_pauli`, `absorb`); S, H, CNOT column rules | **proven** (63 theorems) |
 | 3 | `QLDPC/Schedule/Reorder.lean` | reordering that respects anticommutation preserves the product | not started |
 | 3 | `QLDPC/Schedule/CriticalPath.lean` | M0 = longest anticommuting chain = minimum depth; Kahn schedules reach M0; greedy >= M0 | not started |
 | 3 | `QLDPC/Schedule/Simplify.lean` | within-slot `T.T = S`, `T.T^dagger = I` | not started |
@@ -48,6 +48,33 @@ Modelling assumption: the tier coefficients `α = 1, 1, 2, 4` are integers, so t
 - the classifier returns the lowest tier whose criterion holds (`classify_eq_invalid_iff` ... `classify_eq_t3_iff`);
 - the paper's two-member examples land in tiers 0-3 with `(t, T)` = (2,2), (2,3), (2,4), (2,4), counting data
   qubits only (`tier_table`, `tier_table_t_T`), and a tier-1 clique need not be regular (`exTier1_not_regular`).
+
+**Item 1, Pauli algebra** (checked against the actual Pauli matrices and their tensor products, for any number of
+qubits):
+- the single-qubit table `_LOCAL_MULTIPLICATION` is exactly matrix multiplication, phase included (`σ_mul`), so
+  `multiply_paulis` is correct for whole words (`toMatrix_mul`), and the bit formula of `_multiply_phase` gives the
+  same phase (`multiplyPhase_eq`);
+- `pauli_commutation_parity` decides commutation: `P Q = (-1)^parity Q P` (`toMatrix_comm`), and the parity equals
+  the binary symplectic form used by canonicalization and the tier code (`parity_eq_symplectic`).
+
+**Item 1, Clifford frame** (`rot P θ` = `exp(-iθP)`, so `qiskit_angle = 2θ`):
+- rotations about one axis add their angles (`rot_mul_rot`); conjugating a Pauli `Q` by a rotation about `P` leaves
+  it unchanged if they commute, and gives `cos 2θ Q + i sin 2θ P Q` if they anticommute
+  (`rot_conj_of_commute`, `rot_conj_of_anticommute`): `+i P Q` / `-i P Q` for a `±π/2` quarter-turn, which is the
+  `base_phase = 1 / 3` of `absorb` (`qt_conj_of_anticommute`), and `-Q` for a Pauli rotation
+  (`pauli_conj_of_anticommute`);
+- `conjugate_pauli` returns exactly the frame image of `P`, phase included (`conjugatePauli_spec`), and both
+  branches of `absorb` update the tableau correctly (`absorb_spec`, `absorbPauli_spec`). Together: after absorbing
+  Clifford rotations `R_1, ..., R_k` (circuit order), `conjugate_pauli(P)` returns `C⁻¹ P C` with `C = R_k ⋯ R_1`
+  (`frame_after`), which is the axis a later rotation takes when the Cliffords are moved to the end;
+- on the bits, conjugating by a quarter-turn about `A` adds `A` exactly when the two anticommute
+  (`absorbRow_bits`); the column updates `apply_S_column`, `apply_H_column`, `apply_CNOT_column` are the bit actions
+  of the quarter-turn products `Z_q`, `Z_q X_q Z_q` and `C(Z_c, X_t)` (`sColumn_eq`, `hColumn_eq`, `cnotColumn_eq`),
+  and the S and H matrices act on the letters in the same way (`S_conj`, `H_conj`, `sLetter_bits`, `hLetter_bits`).
+
+Modelling notes: the Pauli-rotation branch is modelled at `qiskit_angle = +π` (`-π` gives the same conjugation).
+The docstrings of `conjugate_pauli` ("F · P · F†") and `absorb` ("F → F · R_Q") hold when `F` is read as `C⁻¹`;
+the code itself computes `C⁻¹ P C`, as proven above.
 
 ### Checking the proofs
 
