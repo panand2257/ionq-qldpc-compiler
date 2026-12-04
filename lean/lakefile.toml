@@ -1,0 +1,16 @@
+name = "QLDPC"
+version = "0.1.0"
+defaultTargets = ["QLDPC"]
+
+[leanOptions]
+autoImplicit = false
+
+# Mathlib pinned to a release tag that matches lean-toolchain (Lean v4.36.0).
+# The exact commit is recorded in lake-manifest.json.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "QLDPC"

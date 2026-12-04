@@ -22,5 +22,8 @@ venv/
 # Logs written by the batch runners
 *.log
 
+# Lean build output and downloaded dependencies (Mathlib); fetched again with `lake exe cache get`
+/lean/.lake/
+
 # QASMBench clone made by the fetch scripts (the selected circuits are kept in benchmarks/qasmbench/*-size/)
 /benchmarks/qasmbench/raw/
