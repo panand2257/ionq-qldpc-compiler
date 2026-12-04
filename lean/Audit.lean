@@ -139,3 +139,21 @@ open QLDPC.Timing QLDPC.Surgery QLDPC.Surgery.Clique
 #print axioms QLDPC.Surgery.rowSwap_inv'
 #print axioms QLDPC.Surgery.run_inv
 #print axioms QLDPC.Surgery.run_canonical
+
+-- Item 2: rewrite rules and Policy A (fully qualified names)
+#print axioms QLDPC.Rotation.rot_mul_conj
+#print axioms QLDPC.Rotation.rot_neg_axis
+#print axioms QLDPC.Rotation.rule11
+#print axioms QLDPC.Rotation.rule12
+#print axioms QLDPC.Rotation.mulWord_fst_mod_two
+#print axioms QLDPC.Rotation.rule1_phase
+#print axioms QLDPC.Rotation.rule1_spec
+#print axioms QLDPC.Rotation.ruleChain_spec
+#print axioms QLDPC.Rotation.rule21
+#print axioms QLDPC.Rotation.rule22
+#print axioms QLDPC.Rotation.seqOp_append
+#print axioms QLDPC.Rotation.conjugatePauli_phase
+#print axioms QLDPC.Rotation.rot_conjugated
+#print axioms QLDPC.Rotation.paStep_inv
+#print axioms QLDPC.Rotation.policyA_split
+#print axioms QLDPC.Rotation.policyA_correct

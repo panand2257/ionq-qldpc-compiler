@@ -9,6 +9,8 @@ It is new code, written for this repository; it does not change any copied file.
 ## Status
 
 A theorem is "proven" only when Lean accepts it with no `sorry` (Lean's marker for a missing proof).
+All eleven files are proven: 237 public theorems, none using `sorry`, and every audited theorem relies only on
+Lean's standard axioms (`Audit.lean`, 134 checks).
 
 | Item | File | Covers | Status |
 |---|---|---|---|
@@ -21,12 +23,12 @@ A theorem is "proven" only when Lean accepts it with no `sorry` (Lean's marker f
 | 3 | `QLDPC/Schedule/Simplify.lean` | within-slot `T.T = S`, `T.T^dagger = I` | **proven** (9 theorems) |
 | 4 | `QLDPC/Surgery/Recombination.lean` | `thm:recomb`, `cor:rowops`: row operations preserve the joint measurement | **proven** (36 theorems) |
 | 5 | `QLDPC/Surgery/Canonicalization.lean` | canonicalization keeps the clique commuting; final single-Z form (`eq:canon_goal`) | **proven** (29 theorems) |
-| 2 | `QLDPC/Rotation/Rewrite.lean` | Clifford quarter-turn past a rotation (Rules 1.1-2.2) | not started |
-| 2 | `QLDPC/Rotation/PolicyA.lean` | moving every Clifford to the end preserves the circuit | not started |
+| 2 | `QLDPC/Rotation/Rewrite.lean` | Clifford quarter-turn past a rotation (Rules 1.1-2.2) | **proven** (10 theorems) |
+| 2 | `QLDPC/Rotation/PolicyA.lean` | moving every Clifford to the end preserves the circuit | **proven** (9 theorems) |
 
 Each file's header names the Python functions it models and the paper claim it supports.
 
-### What is proven so far
+### What is proven
 
 **Item 7, timing** (`budget` = `_tier_depth_budget`; `subBatches` = the slot splitting of `solve_efficient_schedule`):
 - the budget is the largest number of Clifford layers whose `C` and `C^dagger` fit in the idle `p - r` cycles of
@@ -116,6 +118,20 @@ row, pivot qubit and order of the extra qubits):
   `rowSwap_inv'`); after `k` iterations every row is `Z` on its own data qubit plus `Z` entries on ancillas, with
   distinct pivot qubits (`run_canonical`, `eq:canon_goal`). Input condition: commuting rows with no `x` bits on the
   ancillas (true for `P_i ⊗ Z_{a_i}`).
+
+**Item 2, rewrite rules and Policy A** (sequences in circuit order: `[g_1, ..., g_m]` is `g_m ⋯ g_1`):
+- the rule behind every rewrite, `R_Q(φ) C = C R_{C⁻¹QC}(φ)` (`rot_mul_conj`); Rules 1.1 and 1.2 for operators
+  (`rule11`, `rule12`);
+- `commute_clifford_ppr_right` as implemented (axis `P P'`, phase `_phase_for_i_times_sign(sign) +
+  multiplication_phase`, angle negated when the phase is `2`) keeps the circuit for every angle `φ`, and the phase is
+  always `0` or `2`, so its `AssertionError` cannot fire (`rule1_spec`, `rule1_phase`); chaining Rule 1 innermost
+  first, as `commute_clifford_pair_right` and `commute_cliffords_right_step_by_step` do, keeps the circuit
+  (`ruleChain_spec`);
+- `eq:double_commute` for `C(P₁, P₂)`: Rule 2.1 turns `R_{P'}` into `R_{P'P₂}` and Rule 2.2 turns it into
+  `R_{P₁P'}`, with the angle unchanged (`rule21`, `rule22`);
+- `run_efficient_policy_a`: the conjugated T-like axes are always Hermitian (phase `0` or `2`, so
+  `verify_hermitian` cannot fail; `conjugatePauli_phase`), and `t_output + clifford_tail` is the same circuit as the
+  input for every sequence of T-like and Clifford rotations (`policyA_correct`, `policyA_split`).
 
 Modelling notes: the Pauli-rotation branch is modelled at `qiskit_angle = +π` (`-π` gives the same conjugation).
 Item 4's signs (`b`) verify the paper; the Python canonicalization works on bits only. Item 5 assumes each
