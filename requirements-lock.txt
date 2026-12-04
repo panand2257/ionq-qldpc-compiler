@@ -63,6 +63,7 @@ pure-eval==0.2.3
 pycparser==3.0
 pygments==2.20.0
 pygridsynth==2.0.0
+pylatexenc==2.10
 pyparsing==3.3.2
 pytest==9.0.3
 python-dateutil==2.9.0.post0
