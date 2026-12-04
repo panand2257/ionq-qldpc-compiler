@@ -1,6 +1,6 @@
 # ionq-qldpc-compiler
 
-**Private IonQ repository. Proprietary and confidential; patent pending.** For IonQ staff and collaborators who
+**Private repository. Proprietary and confidential, © 2026 IonQ, Inc.** For IonQ staff and collaborators who
 have been given access.
 
 A fault-tolerant quantum compiler for QLDPC code surgery under a magic-state supply. It takes a Clifford+T
@@ -171,8 +171,8 @@ repository's own scripts; see `INDEX.md`, Section 3.7.
 
 ## License
 
-Proprietary and confidential. Copyright © 2026 IonQ, Inc. All rights reserved. Patent pending. This repository
-is private; do not copy or redistribute without IonQ's written permission.
+Proprietary and confidential. Copyright © 2026 IonQ, Inc. All rights reserved. This repository is private; do
+not copy or redistribute without IonQ's written permission.
 
 ## Citation
 
