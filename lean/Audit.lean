@@ -105,3 +105,37 @@ open QLDPC.Timing QLDPC.Surgery QLDPC.Surgery.Clique
 #print axioms QLDPC.Schedule.axis_prod
 #print axioms QLDPC.Schedule.perm_groupBy
 #print axioms QLDPC.Schedule.slot_simplify
+
+-- Item 4: generator recombination (fully qualified names)
+#print axioms QLDPC.Surgery.joint_expand
+#print axioms QLDPC.Surgery.recomb_comm
+#print axioms QLDPC.Surgery.recomb
+#print axioms QLDPC.Surgery.monoL_mul_self
+#print axioms QLDPC.Surgery.recombWord_bits
+#print axioms QLDPC.Surgery.smat_recombWord
+#print axioms QLDPC.Surgery.recombWord_sign
+#print axioms QLDPC.Surgery.rowops
+#print axioms QLDPC.Surgery.rowMul_rowMul
+#print axioms QLDPC.Surgery.rowAdd_eq
+#print axioms QLDPC.Surgery.rowSwap_eq
+#print axioms QLDPC.Surgery.rowAdd_track
+#print axioms QLDPC.Surgery.rowSwap_track
+#print axioms QLDPC.Surgery.rowAdd_inv
+#print axioms QLDPC.Surgery.rowSwap_inv
+
+-- Item 5: canonicalization
+#print axioms QLDPC.Surgery.symp_transvect
+#print axioms QLDPC.Surgery.symp_sColumn
+#print axioms QLDPC.Surgery.symp_hColumn
+#print axioms QLDPC.Surgery.symp_cnotColumn
+#print axioms QLDPC.Surgery.toZ_entry
+#print axioms QLDPC.Surgery.clearStep_spec
+#print axioms QLDPC.Surgery.clearAll_spec
+#print axioms QLDPC.Surgery.rowClear_commuting
+#print axioms QLDPC.Surgery.x_zero_of_commute
+#print axioms QLDPC.Surgery.step5
+#print axioms QLDPC.Surgery.step6
+#print axioms QLDPC.Surgery.pivotStep_spec
+#print axioms QLDPC.Surgery.rowSwap_inv'
+#print axioms QLDPC.Surgery.run_inv
+#print axioms QLDPC.Surgery.run_canonical
