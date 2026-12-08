@@ -220,7 +220,7 @@ written new for this repository; everything else that runs was copied from the d
 | `ftcircuitbench/clifford-t(-pbc)-gridtrans/hamiltonians_5trotter/` | the 11 circuits used in the paper, transpiled |
 | `qasmbench/LICENSE-QASMBench`, `NOTICE-QASMBench` | QASMBench's license notice |
 | `DATA_PROVENANCE.txt` | SHA-256 and source of every file above |
-| `ftcircuitbench/LICENSE-FTCircuitBench` | FTCircuitBench's license (BSD-2-Clause), from the official release `pnnl/FTCircuitBench`; the 36 raw circuits are byte-identical to that release |
+| `ftcircuitbench/LICENSE-FTCircuitBench` | FTCircuitBench's license (BSD-2-Clause), copied from `pnnl/FTCircuitBench` (branch `main`, commit `116df00`); the 36 raw circuits are byte-identical to the files there |
 
 The paper uses 22 small circuits (`simon_n6` has no T-like PPR left after simplification), 14 medium, 28 large
 (`QV_n32`, `qft_n63` and `qugan_n395` are left out) and 11 FTCircuitBench circuits.
