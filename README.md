@@ -163,13 +163,15 @@ python -B -m pytest -p no:cacheprovider -q
 ## Benchmark circuits
 
 The circuits come from [QASMBench](https://github.com/pnnl/QASMBench) (Battelle Memorial Institute; its license
-and notice are in `benchmarks/qasmbench/`) and
-[FTCircuitBench](https://github.com/AdrianHarkness/FTCircuitBench). Both were transpiled with this
-repository's own scripts; see `INDEX.md`, Section 3.7.
+and notice are in `benchmarks/qasmbench/`) and [FTCircuitBench](https://github.com/pnnl/FTCircuitBench)
+(Battelle Memorial Institute, BSD-2-Clause; its license is in `benchmarks/ftcircuitbench/`). The FTCircuitBench
+files were downloaded from its development mirror, AdrianHarkness/FTCircuitBench, and are byte-identical to the
+official release. Both sets were transpiled with this repository's own scripts; see `INDEX.md`, Section 3.7.
 
 ## License
 
-Copyright © 2026 IonQ, Inc.
+Copyright © 2026 IonQ, Inc. Licensed under the Apache License, Version 2.0; see `LICENSE`. The benchmark
+circuits in `benchmarks/` keep their own licenses (QASMBench and FTCircuitBench; see above).
 
 ## Citation
 

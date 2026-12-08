@@ -80,6 +80,7 @@ ionq-qldpc-compiler/
   final-report/           the paper's results: one report per circuit (+ RESULTS_PROVENANCE.txt)
   figures/                where the figure scripts save the paper figures (empty until you run them)
   tests/                  unit tests (pytest)
+  LICENSE                 Apache License 2.0 (the benchmark circuits keep their own licenses)
   PROVENANCE.txt          SHA-256 of every code file and where it came from
   requirements.txt        exact package versions (requirements-lock.txt: full dependency tree)
   pytest.ini              test settings
@@ -219,6 +220,7 @@ written new for this repository; everything else that runs was copied from the d
 | `ftcircuitbench/clifford-t(-pbc)-gridtrans/hamiltonians_5trotter/` | the 11 circuits used in the paper, transpiled |
 | `qasmbench/LICENSE-QASMBench`, `NOTICE-QASMBench` | QASMBench's license notice |
 | `DATA_PROVENANCE.txt` | SHA-256 and source of every file above |
+| `ftcircuitbench/LICENSE-FTCircuitBench` | FTCircuitBench's license (BSD-2-Clause), from the official release `pnnl/FTCircuitBench`; the 36 raw circuits are byte-identical to that release |
 
 The paper uses 22 small circuits (`simon_n6` has no T-like PPR left after simplification), 14 medium, 28 large
 (`QV_n32`, `qft_n63` and `qugan_n395` are left out) and 11 FTCircuitBench circuits.
