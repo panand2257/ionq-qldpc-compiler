@@ -12,7 +12,7 @@ schedule cheaper:
 This repository contains the code, the benchmark circuits and the results behind the paper
 
 > P. Anand, D. Devulapalli, B. Pankovich, D. R. Englund, J. Borregaard,
-> *Magic-State-Aware and QLDPC Code Surgery-Aware Fault-Tolerant Quantum Compiler* (2026).
+> *Logical Compiler for Pauli-based Computation with QLDPC Codes* (2026).
 
 Every code file is the exact version that produced the paper's results. `PROVENANCE.txt` records the hash and
 origin of each one, and the few small changes made for this repository (folder paths, and one diagnostic

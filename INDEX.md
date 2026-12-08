@@ -1,7 +1,7 @@
 # ionq-qldpc-compiler: file index and how to run it
 
-This repository holds the code, inputs and results behind the paper *Magic-State-Aware and QLDPC Code
-Surgery-Aware Fault-Tolerant Quantum Compiler*. It takes a quantum circuit, rewrites it as a schedule of
+This repository holds the code, inputs and results behind the paper *Logical Compiler for
+Pauli-based Computation with QLDPC Codes*. It takes a quantum circuit, rewrites it as a schedule of
 Pauli product measurements (PPMs) for QLDPC code surgery under a magic-state supply, and reduces the depth and
 the surgery space of that schedule.
 

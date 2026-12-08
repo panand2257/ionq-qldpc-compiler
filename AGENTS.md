@@ -6,8 +6,8 @@ file-by-file map is `INDEX.md`; read the section you need there instead of guess
 ## What this is
 
 A fault-tolerant compiler for QLDPC code surgery under a magic-state supply, together with the exact code,
-benchmark inputs and results behind the paper *Magic-State-Aware and QLDPC Code Surgery-Aware Fault-Tolerant
-Quantum Compiler* (2026). © 2026 IonQ, Inc.
+benchmark inputs and results behind the paper *Logical Compiler for Pauli-based Computation with
+QLDPC Codes* (2026). © 2026 IonQ, Inc.
 
 Pipeline: Clifford+T circuit → Pauli product rotations (PPRs) → every Clifford moved to the end → minimum-depth
 schedules → cliques batched under the magic-state supply → slack-aware canonicalization → one report per circuit.
