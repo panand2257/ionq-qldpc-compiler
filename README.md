@@ -1,8 +1,5 @@
 # ionq-qldpc-compiler
 
-**Private repository. Proprietary and confidential, © 2026 IonQ, Inc.** For IonQ staff and collaborators who
-have been given access.
-
 A fault-tolerant quantum compiler for QLDPC code surgery under a magic-state supply. It takes a Clifford+T
 circuit, rewrites it as a schedule of Pauli product measurements, and uses two degrees of freedom to make that
 schedule cheaper:
@@ -172,8 +169,7 @@ repository's own scripts; see `INDEX.md`, Section 3.7.
 
 ## License
 
-Proprietary and confidential. Copyright © 2026 IonQ, Inc. All rights reserved. This repository is private; do
-not copy or redistribute without IonQ's written permission.
+Copyright © 2026 IonQ, Inc.
 
 ## Citation
 
