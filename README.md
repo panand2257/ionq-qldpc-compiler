@@ -177,4 +177,16 @@ circuits in `benchmarks/` keep their own licenses (QASMBench and FTCircuitBench;
 ## Citation
 
 Work based on this code should cite the paper above,
-[arXiv:2612.14103](https://arxiv.org/abs/2612.14103).
+[arXiv:2612.14103](https://arxiv.org/abs/2612.14103):
+
+```bibtex
+@misc{anand2026logicalcompilerpaulibasedcomputation,
+      title={Logical Compiler for Pauli-based Computation with QLDPC Codes},
+      author={Pratyush Anand and Dhruv Devulapalli and Brendan Pankovich and Dirk R. Englund and Johannes Borregaard},
+      year={2026},
+      eprint={2612.14103},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2612.14103},
+}
+```
