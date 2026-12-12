@@ -12,7 +12,8 @@ schedule cheaper:
 This repository contains the code, the benchmark circuits and the results behind the paper
 
 > P. Anand, D. Devulapalli, B. Pankovich, D. R. Englund, J. Borregaard,
-> *Logical Compiler for Pauli-based Computation with QLDPC Codes* (2026).
+> *Logical Compiler for Pauli-based Computation with QLDPC Codes* (2026),
+> [arXiv:2612.14103](https://arxiv.org/abs/2612.14103).
 
 Every code file is the exact version that produced the paper's results. `PROVENANCE.txt` records the hash and
 origin of each one, and the few small changes made for this repository (folder paths, and one diagnostic
@@ -175,4 +176,5 @@ circuits in `benchmarks/` keep their own licenses (QASMBench and FTCircuitBench;
 
 ## Citation
 
-Work based on this code should cite the paper above.
+Work based on this code should cite the paper above,
+[arXiv:2612.14103](https://arxiv.org/abs/2612.14103).
